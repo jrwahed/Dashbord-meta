@@ -1,0 +1,7 @@
+project_id = "chypbpingyxilslujrxw"
+
+[functions.generate-report]
+verify_jwt = false
+
+[functions.calculator-ai]
+verify_jwt = false
